@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# AWS IoT certs/keys (DO NOT COMMIT)
+*.pem
+*.key
+*-private.pem.key
+*-certificate.pem.crt
+certs/
+keys/
+
+# Env
+.env
